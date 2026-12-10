@@ -1,0 +1,7 @@
+{
+  "name": "certifclaude",
+  "version": "0.1.0",
+  "description": "Skills et agent Claude Code pour les commits, les descriptions de PR et la revue de PR (Conventional Commits).",
+  "skills": "./.claude/skills",
+  "agents": "./.claude/agents"
+}
